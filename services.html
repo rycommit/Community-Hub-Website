@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Define basics about the HTML document including the title and stylesheet -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Directory - Thrive Together</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Open+Sans:wght@400;500&display=swap">
+</head>
+<body>
+    <!-- Header with the logo and navbar -->
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo">
+                <a href="index.html">Thrive Together</a>
+            </h1>
+
+            <div class="hamburger" id="hamburger">&#9776;</div>
+
+            <nav id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Homepage</a></li>
+                    <li><a href="services.html" class="active">Service Directory</a></li>
+                    <li><a href="calendar.html">Calendar</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="news.html">News</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-title">
+        <div class="container">
+            <h2>Services</h2>
+        </div>
+    </section>
+
+    <!-- Card Section -->
+    <section class="card-section">
+        <div class="container card-grid">
+
+            <!-- Card 1 -->
+            <div class="card">
+                <img src="images/service-card-1.png" alt="">
+                <h3>Nature Inspired Creative/Craft Retreat Day in a Tipi</h3>
+                <a href="booking.html?event=Nature%20Inspired%20Creative%2FCraft%20Retreat%20Day%20in%20a%20Tipi" class="btn">Book Now</a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <img src="images/service-card-2.png" alt="">
+                <h3>Stop Make a Change - Mental Health & Wellbeing Event</h3>
+                <a href="booking.html?event=Stop%20Make%20a%20Change%20-%20Mental%20Health%20%26%20Wellbeing%20Event" class="btn">Book Now</a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <img src="images/service-card-3.png" alt="">
+                <h3>April Run Club at Kip & Nook</h3>
+                <a href="booking.html?event=April%20Run%20Club%20at%20Kip%20%26%20Nook" class="btn">Book Now</a>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card">
+                <img src="images/service-card-4.png" alt="">
+                <h3>'Highland Cow' Painting Workshop</h3>
+                <!-- The event name in the URL must match the booking dropdown option exactly, including the
+                     apostrophes around 'Highland Cow'. They are encoded as %27 so the booking page can decode
+                     them back into ' and pre-select the correct event. -->
+                <a href="booking.html?event=%27Highland%20Cow%27%20Painting%20Workshop" class="btn">Book Now</a>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="card">
+                <img src="images/service-card-5.png" alt="">
+                <h3>Yoga Nada with Voice Bath</h3>
+                <a href="booking.html?event=Yoga%20Nada%20with%20Voice%20Bath" class="btn">Book Now</a>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="card">
+                <img src="images/service-card-6.png" alt="">
+                <h3>Rethinking Dietary Patterns and Cancer Risk</h3>
+                <a href="booking.html?event=Rethinking%20Dietary%20Patterns%20and%20Cancer%20Risk" class="btn">Book Now</a>
+            </div>
+
+        </div>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
